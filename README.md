@@ -1,2 +1,2 @@
 # Flappy-Bird-E334
-334
+Open exe file to open the game
